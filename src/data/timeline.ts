@@ -6,8 +6,6 @@ export interface TimelineEntry {
   title: string;
   description: string;
   tags: string[];
-  companyUrl?: string;
-  featured?: boolean;
 }
 
 export const timelineEntries: TimelineEntry[] = [
@@ -20,8 +18,6 @@ export const timelineEntries: TimelineEntry[] = [
     description:
       'Built sourcing platform features to streamline procurement and vendor lifecycle workflows across enterprise teams.',
     tags: ['React', 'TypeScript', 'Enterprise'],
-    companyUrl: 'https://www.wabteccorp.com/',
-    featured: true,
   },
   {
     id: 'wabtec-taskflow',
@@ -32,7 +28,6 @@ export const timelineEntries: TimelineEntry[] = [
     description:
       'Designed a scheduling engine for database scripts, API orchestration, and repeatable automation jobs.',
     tags: ['Scheduling', 'APIs', 'Automation'],
-    companyUrl: 'https://www.wabteccorp.com/',
   },
   {
     id: 'wabtec-multitenant',
@@ -43,7 +38,6 @@ export const timelineEntries: TimelineEntry[] = [
     description:
       'Made frontend and backend layers tenant-aware and database-agnostic, including Oracle integration paths.',
     tags: ['Multi-Tenant', 'Oracle', 'Architecture'],
-    companyUrl: 'https://www.wabteccorp.com/',
   },
   {
     id: 'wabtec-angular-migration',
@@ -54,7 +48,6 @@ export const timelineEntries: TimelineEntry[] = [
     description:
       'Led incremental migration from AngularJS to Angular using a hybrid delivery strategy for zero-disruption rollout.',
     tags: ['Angular', 'Migration', 'Leadership'],
-    companyUrl: 'https://www.wabteccorp.com/',
   },
   {
     id: 'ge-oracle-migration',
@@ -85,6 +78,5 @@ export const timelineEntries: TimelineEntry[] = [
     description:
       'Developed healthcare mobile features using Backbone.js and Java Spring for patient-facing workflows.',
     tags: ['Backbone.js', 'Spring', 'Healthcare'],
-    companyUrl: 'https://www.upmc.com/',
   },
 ];

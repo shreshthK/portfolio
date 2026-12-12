@@ -1,50 +1,23 @@
-# React + TypeScript + Vite
+# Kandari OS
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Shreshth Kandari’s desktop portfolio runs on React, TypeScript, and Vite. The desktop combines projects, work history, and contact information with a small arcade, pixel editor, sequencer, and simulated terminal.
 
-Currently, two official plugins are available:
+## Development
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Run `npm ci` to install the locked dependencies, then `npm run dev` to start the local server.
 
-## Expanding the ESLint configuration
+| Command | Result |
+| --- | --- |
+| `npm run lint` | Check TypeScript and React source with ESLint |
+| `npm run build` | Type-check the project and build the site in `dist/` |
+| `npm run preview` | Serve the production build locally |
+| `npm run standalone` | Create `previews/KandariOS.html` with the résumé and app embedded for offline use |
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+## Editing the portfolio
 
-- Configure the top-level `parserOptions` property like this:
+- Edit `src/data/projects.ts` and `src/data/timeline.ts` for projects and experience.
+- Update the introduction, bio, and contact links in `src/os/Content.tsx`.
+- Replace `src/assets/shreshth resume.pdf` to update the download.
+- The desktop and window controls live in `src/os/Desktop.tsx`. The interactive apps live in `src/os/Toys.tsx`.
 
-```js
-export default tseslint.config({
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
-```
-
-- Replace `tseslint.configs.recommended` to `tseslint.configs.recommendedTypeChecked` or `tseslint.configs.strictTypeChecked`
-- Optionally add `...tseslint.configs.stylisticTypeChecked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and update the config:
-
-```js
-// eslint.config.js
-import react from 'eslint-plugin-react'
-
-export default tseslint.config({
-  // Set the react version
-  settings: { react: { version: '18.3' } },
-  plugins: {
-    // Add the react plugin
-    react,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended rules
-    ...react.configs.recommended.rules,
-    ...react.configs['jsx-runtime'].rules,
-  },
-})
-```
+The site stores preferences, discoveries, artwork, beats, and the high score in the visitor’s browser when local storage is available.
